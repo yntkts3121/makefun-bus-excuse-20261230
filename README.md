@@ -1,5 +1,9 @@
 # Applause in the Wing Mirror
 
+[![make.fun competition](https://make.fun/badge/competition/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
+[![make.fun rank](https://make.fun/badge/rank/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/yntkts3121/makefun-bus-excuse-20261230.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
+[![make.fun reward](https://make.fun/badge/reward/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/yntkts3121/makefun-bus-excuse-20261230.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
+
 Entry for the make.fun bounty "Your Bus Drove Right Past Your Stop - One-Sentence Excuse":
 https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64
 
